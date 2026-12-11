@@ -8,7 +8,7 @@
 
 Pod::Spec.new do |spec|
   spec.name         = "GravityDockToBid"
-  spec.version      = "1.0.0"
+  spec.version      = "1.0.1"
   spec.summary      = "ToBid（WindMill）广告变现 SDK 的 GravityDock 适配模块。"
   spec.homepage     = "https://github.com/GravityInfinite/ios-dock-tobid"
   spec.license      = { :type => "MIT", :file => "LICENSE" }
